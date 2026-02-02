@@ -1,0 +1,121 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "admin",
+      "email": "admin@riwi.com",
+      "password": "admin",
+      "role": "admin",
+      "jobTitle": "Product Designer",
+      "avatar": "AM",
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "user",
+      "email": "user@riwi.com",
+      "password": "user",
+      "role": "user",
+      "jobTitle": "Developer",
+      "avatar": "SL",
+      "createdAt": "2024-01-02T00:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "andres ",
+      "email": "andres@riwi.com",
+      "password": "andres",
+      "role": "user",
+      "jobTitle": "Backend ",
+      "avatar": "RP",
+      "createdAt": "2024-01-03T00:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "name": "mateo",
+      "email": "mateo@riwi.com",
+      "password": "mateo",
+      "role": "user",
+      "jobTitle": "QA ",
+      "avatar": "MO",
+      "createdAt": "2024-01-04T00:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "name": "david",
+      "email": "david@riwi.com",
+      "password": "david",
+      "role": "user",
+      "jobTitle": "DevOps",
+      "avatar": "CM",
+      "createdAt": "2024-01-05T00:00:00.000Z"
+    },
+    {
+      "name": "laura",
+      "email": "laura@riwi.com",
+      "password": "laura",
+      "role": "user",
+      "avatar": "JD",
+      "jobTitle": "User",
+      "createdAt": "2026-02-02T13:39:49.569Z",
+      "id": 6
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Update Documentation",
+      "description": "Review and update the project documentation for Q4",
+      "status": "in progress",
+      "priority": "medium",
+      "userId": 2,
+      "assignee": "laura",
+      "createdAt": "2023-10-20T10:00:00.000Z",
+      "dueDate": "2023-10-24"
+    },
+    {
+      "id": 3,
+      "title": "Refactor code:",
+      "description": "Complete the quarterly review presentation",
+      "status": "completed",
+      "priority": "medium",
+      "userId": 4,
+      "assignee": "andres",
+      "createdAt": "2023-10-15T14:00:00.000Z",
+      "dueDate": "2023-10-20"
+    },
+    {
+      "id": 4,
+      "title": "Database Optimization",
+      "description": "Optimize database queries for better performance",
+      "status": "in progress",
+      "priority": "high",
+      "userId": 5,
+      "assignee": "david",
+      "createdAt": "2023-10-22T11:00:00.000Z",
+      "dueDate": "2023-10-25"
+    },
+    {
+      "id": 5,
+      "title": "Update database schema",
+      "description": "Update database schema",
+      "status": "pending",
+      "priority": "medium",
+      "userId": 2,
+      "assignee": "laura",
+      "createdAt": "2023-10-23T08:00:00.000Z",
+      "dueDate": "2023-10-30"
+    },
+    {
+      "title": "Advanced Calculus Finals Prep",
+      "description": "Advanced Calculus Finals Prep",
+      "status": "pending",
+      "priority": "low",
+      "dueDate": "2026-02-13",
+      "userId": 2,
+      "assignee": "laura",
+      "createdAt": "2026-02-02T17:27:45.110Z",
+      "id": 7
+    }
+  ]
+}
